@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my practice: name, town, what we treat and at what ages, therapists with registrations and working days, how a first visit runs, where we meet, fees, hours, how parents book a call>. Motion is CSS scroll-driven animation plus the inline motion kit: keep the gate script, the ids, the data-8b attributes and four word spans in the first-visit heading; add no animation library. Ask me for any missing fact and never invent registrations, fees, quotes or contacts.
 ```
 
-Give the agent the facts only your practice has: registrations, therapist names and working days, the ages each help card serves, fees, step timings, service areas and hours. The demo invents all of them, including the Exeter address and the HCPC claim. Replace the two-part wordmark first, in the nav and the footer. Vibe coding this speech therapist website template for Claude Code, Cursor or Codex works well when the agent asks for these facts instead of filling gaps, as the [guide to working in Claude Code](https://8b.com/templates/for-claude-code/) explains.
+Give the agent the facts only your practice has: registrations, therapist names and working days, the ages each help card serves, fees, step timings, service areas and hours. The demo invents all of them, including the Exeter address and the HCPC claim. Replace the two-part wordmark first, in the nav and the footer. Vibe coding this speech therapist website template for Claude Code, Cursor or Codex works well when the agent asks for these facts instead of filling gaps, as the guide to using [website templates for Claude Code](https://8b.com/templates/for-claude-code/) explains.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=speech-therapist-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -78,6 +78,15 @@ Choose this when the practice is small, family facing and sells by phone: named 
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/speech-therapist-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
